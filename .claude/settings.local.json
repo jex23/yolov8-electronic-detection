@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pandoc:*)",
+      "Bash(echo no_fpdf:*)",
+      "Bash(pip install:*)",
+      "Bash(cd:*)"
+    ]
+  }
+}
